@@ -1,0 +1,41 @@
+* {
+    text-decoration: none;
+    list-style: none;
+
+}
+
+.hero {
+    background-color: rgb(251, 234, 243);
+
+}
+
+.main {
+    background-color: rgb(251, 234, 243);
+}
+
+#contact{
+    background-color: rgb(251, 234, 243);
+}
+.logo {
+    margin-left: 60px;
+    background-color: darksalmon;
+}
+
+.navbar {
+    background: linear-gradient(rgb(250, 128, 152), rgb(253, 138, 138), rgb(245, 187, 187));
+
+    font-size: 1.5rem;
+}
+
+.navbar a {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    padding: 20px;
+    
+}
+
+footer {
+    background: linear-gradient(rgb(250, 128, 152), rgb(253, 138, 138), rgb(245, 187, 187));
+}
